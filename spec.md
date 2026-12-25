@@ -326,6 +326,7 @@ src/
   check_matches.py        compares birth days with Wikidata
   simulate.py             simulated people with planted effects
   power.py
+  charts.py               charts for the article
   analyze.py
 tests/
 data/
@@ -341,9 +342,9 @@ results/                  written by scripts only
 - [x] **M3 Feasibility.** Eligible people are counted, matches are confirmed by birth day, and Julian dates are checked.
 - **M4 Verses.** Withdrawn in v0.5.
 - [x] **M5 Analysis code.** The pipeline runs on simulated data and recovers planted effects. Power is simulated.
-- [ ] **M6 Publish the plan.** Push `docs/analysis_plan.md`, the rules and the code to GitHub before the analysis is run. **Sections 3 to 7 freeze here.**
+- [x] **M6 Publish the plan.** Push `docs/analysis_plan.md`, the rules and the code to GitHub before the analysis is run. **Sections 3 to 7 freeze here.**
 - **M7 Data.** Withdrawn in v0.5. There is no hand coding, and the joined files are ready.
-- [ ] **M8 Run once.** Confirmatory analysis, then robustness checks.
+- [x] **M8 Run once.** Confirmatory analysis, then robustness checks.
 - [ ] **M9 Publish.** Medium article, code and permitted data, whatever the result.
 
 **Do not compute a weight for a real person before M6.**
