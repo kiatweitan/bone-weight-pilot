@@ -17,7 +17,7 @@ This study tests whether 袁天罡称骨算命 (bone-weight fortune telling) des
 
 All robustness checks are in `results/main.json`. S12 was not run, because we have no monthly birth counts. The lifespan and distribution charts were made after the main run and are descriptive.
 
-Birth records: [Open Gauquelin Database](https://opengauquelin.org/), CC-BY-SA-4. Outcomes: [Laouenan et al. (2022)](https://doi.org/10.1038/s41597-022-01369-4).
+Birth records: [Open Gauquelin Database](https://opengauquelin.org/), CC-BY-SA-4. Outcomes: [Laouenan et al. (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9184645/), DOI 10.1038/s41597-022-01369-4.
 
 ## Setup
 
@@ -43,17 +43,3 @@ Put `ogdb-time.csv.zip` and `cross-verified-database.csv.gz` in `data/raw/`. `do
 ```
 
 `docs/codebook.md` defines the columns of the two input files.
-
-## Milestones
-
-| Milestone | Status |
-|---|---|
-| M1 Scoring | Done |
-| M2 Permissions | Done. See `docs/permissions.md` |
-| M3 Feasibility | Done |
-| M4 Verses | Withdrawn |
-| M5 Analysis code | Done |
-| M6 Plan published | `docs/analysis_plan.md` |
-| M7 Data | Withdrawn: no hand coding |
-| M8 Run | Done once. See `results/main.json` |
-| M9 Publish | Article in progress |

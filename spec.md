@@ -335,21 +335,7 @@ data/
 results/                  written by scripts only
 ```
 
-## 10. Milestones
-
-- [x] **M1 Scoring.** `bone_weight.py`, the weight files and tests. Every vector in 3.3 and the distribution in 3.4 are reproduced.
-- [x] **M2 Permissions.** Terms of both sources checked and logged.
-- [x] **M3 Feasibility.** Eligible people are counted, matches are confirmed by birth day, and Julian dates are checked.
-- **M4 Verses.** Withdrawn in v0.5.
-- [x] **M5 Analysis code.** The pipeline runs on simulated data and recovers planted effects. Power is simulated.
-- [x] **M6 Publish the plan.** Push `docs/analysis_plan.md`, the rules and the code to GitHub before the analysis is run. **Sections 3 to 7 freeze here.**
-- **M7 Data.** Withdrawn in v0.5. There is no hand coding, and the joined files are ready.
-- [x] **M8 Run once.** Confirmatory analysis, then robustness checks.
-- [ ] **M9 Publish.** Medium article, code and permitted data, whatever the result.
-
-**Do not compute a weight for a real person before M6.**
-
-## 11. Limits to state in the article
+## 10. Limits to state in the article
 
 - The sample is mostly Western. The study tests 称骨 as a universal claim about birth time.
 - The study tests the weight, not the verses that go with it.
@@ -361,6 +347,6 @@ results/                  written by scripts only
 - Recorded birth times are often rounded.
 - AI assistance must be disclosed; the human author is responsible for the content.
 
-## 12. Open items
+## 11. Open items
 
 - Citable printed source for the weight table. Without one, the article must say that the table comes from a website.

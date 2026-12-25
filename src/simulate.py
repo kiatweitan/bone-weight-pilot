@@ -1,4 +1,4 @@
-"""Simulated births and outcomes with planted effects, for testing the pipeline (M5)."""
+"""Simulated births and outcomes with planted effects, for testing the pipeline."""
 from datetime import timedelta
 
 import numpy as np

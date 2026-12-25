@@ -12,7 +12,7 @@
 ## Cross-verified database of notable people: used
 
 - The [DataCite record](https://api.datacite.org/dois/10.21410/7E4/RDAG3O) says that the dataset "can be used for research purposes" and that the paper should be cited instead of the data.
-- Citation: Laouenan, M., Bhargava, P., Eyméoud, J.-B., Gergaud, O., Plique, G. & Wasmer, E. (2022). A cross-verified database of notable people, 3500BC-2018AD. *Scientific Data* 9, 290. <https://doi.org/10.1038/s41597-022-01369-4>
+- Citation: Laouenan, M., Bhargava, P., Eyméoud, J.-B., Gergaud, O., Plique, G. & Wasmer, E. (2022). A cross-verified database of notable people, 3500BC-2018AD. *Scientific Data* 9, 290. DOI 10.1038/s41597-022-01369-4. Free copy: <https://pmc.ncbi.nlm.nih.gov/articles/PMC9184645/>
 - The paper is under CC BY 4.0. The dataset record names no licence, so do not republish the file or its columns.
 - File: `cross-verified-database.csv.gz`, supplied by the author of this study on 2026-12-25
 - SHA-256: `fe44aa6f97cf9f6c12d040137f92a9f4d0fd1f50e28f7f5d80eeae29b487828d`
