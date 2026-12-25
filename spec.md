@@ -327,6 +327,7 @@ src/
   simulate.py             simulated people with planted effects
   power.py
   charts.py               charts for the article
+  export_people.py        per-person table
   analyze.py
 tests/
 data/
